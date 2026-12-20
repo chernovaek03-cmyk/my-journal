@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.chernovaek03_cmyk.twa",
+      "sha256_cert_fingerprints": [
+        "9A:C4:B2:BD:20:A4:B9:E0:C9:58:D7:32:12:0E:A1:6E:DD:5F:5C:47:CB:F6:FF:87:BF:97:40:07:67:16:16:CF"
+      ]
+    }
+  }
+]
